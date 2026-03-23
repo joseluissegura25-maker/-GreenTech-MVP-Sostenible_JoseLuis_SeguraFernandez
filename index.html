@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salvemos el Planeta | GreenTech</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Nativo que sustituye a Bootstrap  */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f4fdf4;
+            margin: 0;
+        }
+
+        .hero-sostenible {
+            /* Imagen optimizada (redimensionada) en lugar de la original de 3000px */
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                              url("https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1200&auto=format&fit=crop");
+            background-size: cover;
+            background-position: center;
+            height: 1000px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 { font-size: 3.5rem; text-shadow: 2px 2px 5px rgba(0,0,0,0.8); }
+
+        /* Botón con CSS puro, sin frameworks  */
+        .btn-eco {
+            background-color: #28a745;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="hero-sostenible">
+        <h1>Salvemos el Planeta</h1>
+        <p>Únete a la revolución verde de GreenTech.</p>
+        <button class="btn-eco">🍃 Quiero ayudar</button>
+    </div>
+
+    <img src="otra-imagen-ecologica.jpg" loading="lazy" alt="Bosque sostenible" style="width:100%; display:block;">
+
+</body>
+</html>
